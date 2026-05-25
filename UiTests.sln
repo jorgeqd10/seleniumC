@@ -1,0 +1,88 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "build", "build", "{47CFCD53-7160-4986-A92C-63DCC347DDD2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{49F41BFE-A2D5-43AA-BC07-11285951DAA7}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		.gitattributes = .gitattributes
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tests", "src\Tests\Tests.csproj", "{06C041C0-1560-4C42-8EB8-78360F28C50B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrastructure", "src\Infrastructure\Infrastructure.csproj", "{2376F220-EFFC-43CC-86F9-E1D794B56A9D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PageObjectModels", "src\PageObjectModels\PageObjectModels.csproj", "{8AD839B9-37D1-42DF-A4F7-AFB9BF6D2124}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Steps", "src\Steps\Steps.csproj", "{7A1866C2-BB57-4C1B-8687-186BAC07B890}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "src\Common\Common.csproj", "{10D58186-4B17-48B0-A7F6-AFEE6601C729}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Services", "src\Services\Services.csproj", "{CF272CDD-E255-4EB8-ABE2-71232BBC4A56}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".github", ".github", "{9C7A46F9-23B5-4EA4-9971-B5FCA94239E6}"
+	ProjectSection(SolutionItems) = preProject
+		.github\copilot-instructions.md = .github\copilot-instructions.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shell", "Shell", "{E580B9D1-9CD7-467C-A0C9-C25533BBB164}"
+	ProjectSection(SolutionItems) = preProject
+		exportToTestMo.bat = exportToTestMo.bat
+		exportToTestMo.sh = exportToTestMo.sh
+		generate_report.py = generate_report.py
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{06C041C0-1560-4C42-8EB8-78360F28C50B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06C041C0-1560-4C42-8EB8-78360F28C50B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06C041C0-1560-4C42-8EB8-78360F28C50B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06C041C0-1560-4C42-8EB8-78360F28C50B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2376F220-EFFC-43CC-86F9-E1D794B56A9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2376F220-EFFC-43CC-86F9-E1D794B56A9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2376F220-EFFC-43CC-86F9-E1D794B56A9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2376F220-EFFC-43CC-86F9-E1D794B56A9D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8AD839B9-37D1-42DF-A4F7-AFB9BF6D2124}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AD839B9-37D1-42DF-A4F7-AFB9BF6D2124}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AD839B9-37D1-42DF-A4F7-AFB9BF6D2124}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AD839B9-37D1-42DF-A4F7-AFB9BF6D2124}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A1866C2-BB57-4C1B-8687-186BAC07B890}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A1866C2-BB57-4C1B-8687-186BAC07B890}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A1866C2-BB57-4C1B-8687-186BAC07B890}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A1866C2-BB57-4C1B-8687-186BAC07B890}.Release|Any CPU.Build.0 = Release|Any CPU
+		{10D58186-4B17-48B0-A7F6-AFEE6601C729}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10D58186-4B17-48B0-A7F6-AFEE6601C729}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10D58186-4B17-48B0-A7F6-AFEE6601C729}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10D58186-4B17-48B0-A7F6-AFEE6601C729}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF272CDD-E255-4EB8-ABE2-71232BBC4A56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF272CDD-E255-4EB8-ABE2-71232BBC4A56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF272CDD-E255-4EB8-ABE2-71232BBC4A56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF272CDD-E255-4EB8-ABE2-71232BBC4A56}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{06C041C0-1560-4C42-8EB8-78360F28C50B} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{2376F220-EFFC-43CC-86F9-E1D794B56A9D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{8AD839B9-37D1-42DF-A4F7-AFB9BF6D2124} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{7A1866C2-BB57-4C1B-8687-186BAC07B890} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{10D58186-4B17-48B0-A7F6-AFEE6601C729} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{CF272CDD-E255-4EB8-ABE2-71232BBC4A56} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{9C7A46F9-23B5-4EA4-9971-B5FCA94239E6} = {49F41BFE-A2D5-43AA-BC07-11285951DAA7}
+		{E580B9D1-9CD7-467C-A0C9-C25533BBB164} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1F44FC3F-ABF3-4AA3-BEFC-6E1BFFB4117F}
+	EndGlobalSection
+EndGlobal

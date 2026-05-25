@@ -1,0 +1,51 @@
+﻿{
+    "Polling": {
+        "SelectPopulateDefaultTimeout": "10000",
+        "SelectPopulatePollingInterval": "500"
+    },
+    "Api": {
+        "BasicClient": {
+            "ClientIdEnvVarKey": "ApiBasicClientId",
+            "ClientSecretEnvVarKey": "ApiBasicClientSecret",
+            "Issuer": "https://identity.qa.alsac.stjude.org/oauth2/ausqqvn3ynUdA0h2u1d7"
+        },
+        "RaffleApi": {
+            "BaseUrl": "https://raffle-tem.apps.qa.alsac.stjude.org/v1"
+        }
+    },
+    "DriverSetup": {
+        "Headless": false,
+        "UserUserDataDir": false,
+        "UserDataDir": "--user-data-dir=C:/Users/janiszs/AppData/Local/Google/Chrome/User Data/AutoTest"
+    },
+    "Environment": {
+        "RaffleBaseUrl": "https://services.qa.stjude.org/raffle",
+        "OklahomaWeb": "https://www.qa.stjude.org/give/dream-home/oklahoma-city/ticket.html",
+        "PreCreateRaffleIds": {
+            "Search": "d7c30998-9a33-4a83-a959-8b38b45d7989",
+            "Filter": "c184c664-2491-40ca-dbac-08dd268ce4ad"
+        }
+    },
+    "TestData": {
+        "CreditCard": {
+            "Visa": {
+                "Number": "4111111111111111"
+            },
+            "Master": {
+                "Number": "5555555555554444"
+            },
+            "Discover": {
+                "Number": "6011111111111117"
+            },
+            "Amex": {
+                "Number": "378282246310005"
+            }
+        },
+        "Constituent": {
+            "Tennessee": {
+                "StateCode": "TN",
+                "ZipCode": "38105"
+            }
+        }
+    }
+}
